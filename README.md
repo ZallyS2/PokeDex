@@ -1,24 +1,44 @@
-# Pokedex
+<div align="center">
 
-<p align="middle">•Completo•</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:DA70D6&height=170&section=header&text=Pok%C3%A9dex%20%F0%9F%94%B4&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Pokédex 🔴" />
 
-<img align="right" alt="zallih" width="150" src="https://github.com/zallih/Images/blob/main/zally.png?raw=true">
-  <br><br>
-<div style="display: inline_block"><br>
- 
-  <img align="center" alt="zallih-css" height="40" width="40" src="https://angular.io/assets/images/logos/angularjs/AngularJS-Shield.svg">
-  Framework utilizada: <a href="#">Angular</a><br><br>
+### Temos que pegar!
 
-  <br>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 
-  <p align="center">
- 
-━━━━━━ • ✿ • ━━━━━━
-  </p>
-  
-  <p>
-  Criando pokedex usando Angular e API
-    
-   Para ver o site clique  <a href="https://poke-dex-zeta.vercel.app/">AQUI</a>
-  </p>
+<a href="https://poke-dex-zeta.vercel.app/"><img src="https://img.shields.io/badge/ACESSAR%20O%20SITE-8A2BE2?style=for-the-badge" height="42" alt="Acessar o site" /></a>
 
+</div>
+
+## 📖 Sobre o projeto
+
+Uma Pokédex feita em Angular que busca os dados em uma API, com lista, pesquisa e página de detalhes.
+
+✅ Projeto completo.
+
+## ⚙️ Como executar
+
+```sh
+git clone https://github.com/ZallyS2/PokeDex.git
+cd PokeDex
+npm install
+npm start
+```
+
+## 💜 Projeto feito por Zally
+
+<img align="right" alt="Zally" width="150" src="https://github.com/ZallyS2/Images/blob/main/zally.png?raw=true">
+  <a href="https://www.instagram.com/zappiello.o/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="mailto:lailazappiello90@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Gmail" /></a>
+    <a href="https://wa.me/5511981642627"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="https://www.linkedin.com/in/laila-zappiello/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br><br><br><br>
+<br><br><br><br>
+
+<p align="center">
+  🌌 <strong>"May the Force be with you."</strong> – Star Wars
+</p>
+<p align="center">
+<img src="https://github.com/ZallyS2/Images/blob/main/Jedi%20grogu%F0%9F%92%9A.jpeg?raw=true" width="250px" alt="Grogu" />
+</p>
